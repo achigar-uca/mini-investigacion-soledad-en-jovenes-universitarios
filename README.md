@@ -18,5 +18,5 @@ Este estudio analiza la prevalencia de los sentimientos de soledad no deseada en
 * **Autoría:** [Nombre y apellidos de los/as autores/as] — Alumnado de la Universidad de Cádiz (UCA).
 * **Declaración de uso de Inteligencia Artificial:**
   * **Herramienta utilizada:** Gemini (Google).
-  * **Finalidad:** Se ha empleado como apoyo para sintetizar los resultados del informe de investigación y estructurar este archivo `README.md` en formato Markdown a partir de los datos anonimizados.
-  * **Revisión humana:** El equipo autor ha revisado, contrastado y validado la exactitud de todos los porcentajes y datos numéricos frente al informe y la hoja de datos anonimizada, asegurando la coherencia del texto y ajustando la redacción final antes de su entrega.
+  * **Finalidad:** Se ha empleado como apoyo para sintetizar los resultados del informe de investigación y estructurar el trabajo en formato Markdown a partir de los datos anonimizados.
+  * **Revisión humana:** Se ha revisado, contrastado y validado la exactitud de todos los porcentajes y datos numéricos frente al informe y la hoja de datos anonimizada antes de su entrega.
