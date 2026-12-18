@@ -13,6 +13,16 @@ Este estudio analiza la prevalencia de los sentimientos de soledad no deseada en
 * **Momentos críticos:** Los momentos de mayor vulnerabilidad señalados por el alumnado son pasar tiempo en redes sociales, los fines de semana y las épocas de exámenes.
 * **Desconocimiento de recursos de ayuda:** El 90,9 % de los participantes (10 de 11) desconoce la existencia de recursos gratuitos de apoyo emocional.
 
+## Gráficos de resultados
+
+### Distribución por tramo de edad
+
+![Distribución del alumnado participante por tramo de edad](imagenes/distribucion-por-tramo-de-edad.png)
+
+### Influencia de las redes sociales en la sensación de soledad
+
+![Percepción del alumnado sobre si las redes sociales aumentan la sensación de soledad](imagenes/influencia-redes-sociales-soledad.jpeg)
+
 ## Autoría y declaración de uso de IA
 
 * **Autoría:** [Nombre y apellidos de los/as autores/as] — Alumnado de la Universidad de Cádiz (UCA).
