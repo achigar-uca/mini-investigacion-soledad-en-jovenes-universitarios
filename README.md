@@ -23,10 +23,16 @@ Este estudio analiza la prevalencia de los sentimientos de soledad no deseada en
 
 ![Percepción del alumnado sobre si las redes sociales aumentan la sensación de soledad](imagenes/influencia-redes-sociales-soledad.jpeg)
 
+## Documentos
+
+- [Informe de investigación (PDF)](<Soledad no deseada en jovenes universitarios.pdf>)
+- [Datos anonimizados (CSV)](datos_soledad_anonimizados.csv)
+- [Presentación (PDF)](<Presentación - Soledad no deseada en jóvenes universitarios.pdf>)
+
 ## Autoría y declaración de uso de IA
 
-* **Autoría:** [Nombre y apellidos de los/as autores/as] — Alumnado de la Universidad de Cádiz (UCA).
+* **Autoría:** Lidia Contreras Rodríguez, Alejandro de la Chica García, Miriam Montero Mena y Laura María Guerrero Fernández — alumnado de la Universidad de Cádiz (UCA).
 * **Declaración de uso de Inteligencia Artificial:**
   * **Herramienta utilizada:** Gemini (Google).
   * **Finalidad:** Se ha empleado como apoyo para sintetizar los resultados del informe de investigación y estructurar el trabajo en formato Markdown a partir de los datos anonimizados.
-  * **Revisión humana:** Se ha revisado, contrastado y validado la exactitud de todos los porcentajes y datos numéricos frente al informe y la hoja de datos anonimizada antes de su entrega.
+  * **Revisión humana:** El equipo revisó y contrastó los porcentajes y datos numéricos con el informe y la hoja de datos anonimizada antes de la entrega.
